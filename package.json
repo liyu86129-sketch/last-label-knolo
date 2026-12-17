@@ -1,0 +1,20 @@
+{
+  "name": "last-label-replay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "node --test match.test.mjs cases.test.mjs",
+    "verify": "node replay.mjs",
+    "demo": "node render.mjs"
+  },
+  "devDependencies": {
+    "@knolo/cli": "6.2.11",
+    "@knolo/box": "0.1.2",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/core": "6.2.4",
+    "@knolo/tools": "0.2.2",
+    "@knolo/exchange": "0.1.1"
+  }
+}
